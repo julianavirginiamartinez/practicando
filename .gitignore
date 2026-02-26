@@ -1,0 +1,9 @@
+# Ignorar todo
+*
+
+# PERMITIR solo estos archivos
+!server.js
+!client.js
+
+# (opcional) permitir el propio gitignore
+!.gitignore
